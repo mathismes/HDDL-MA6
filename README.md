@@ -26,4 +26,4 @@ python -m ipykernel install --user --name=venv_nlp --display-name "Python (.venv
 
 ## Roadmap
 
-<u>Premier objectif</u> : partir d'un modèle simple comme 'sentiment-analysis' et trouver un modèle 'pre-trained' qui précise le nombres de tokens max du dataset et ensuite faire de l'inférence avec des input de différentes tailles et évaluer la pertinence du modèle.
+__Premier objectif__ : partir d'un modèle simple comme 'sentiment-analysis' et trouver un modèle 'pre-trained' qui précise le nombres de tokens max du dataset et ensuite faire de l'inférence avec des input de différentes tailles et évaluer la pertinence du modèle.
