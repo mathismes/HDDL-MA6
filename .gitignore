@@ -1,1 +1,4 @@
 .venv_nlp
+
+.DS_Store
+__pycache__/
